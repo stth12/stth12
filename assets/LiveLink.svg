@@ -1,3 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="182" viewBox="0 0 1200 182">
 <rect width="100%" height="100%" fill="#090912" rx="22"/>
-<style>text{font-family:Arial,sans-serif}.mono{font-family:Consolas,monospace;letter-spacing:2px}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="22" y="21" width="140" height="140" rx="16" fill="#ff509e" opacity=".09"/><g stroke="#ff509e" fill="none" stroke-width="5" stroke-linecap="round"><path d="M44 85v12"/><path d="M56 77v28"/><path d="M68 61v60"/><path d="M80 73v36"/><path d="M92 51v80"/><path d="M104 66v50"/><path d="M116 81v20"/><path d="M128 71v40"/><path d="M140 85v12"/></g><text x="198" y="45" font-size="17" fill="#ff509e" class="mono">02   /   VST3   /   WINDOWS   /   SWIFTUI</text><text x="196" y="101" font-size="47" fill="white" class="sans">LiveLink</text><text x="198" y="145" font-size="26" fill="#c7c4da" class="sans">Stream audio from your DAW to an iPhone.</text><path stroke="#ff509e" stroke-width="5" fill="none" d="M1095 113l44 -44m-39 0h39v39"/></svg>
+<style>text{font-family:Arial,sans-serif}.mono{font-family:Consolas,monospace;letter-spacing:2px}
+@keyframes levels {
+  0%,100% {transform:scaleY(.62)}
+  24% {transform:scaleY(1.13)}
+  52% {transform:scaleY(.36)}
+  78% {transform:scaleY(.92)}
+}
+g path {transform-origin:92px 91px;animation:levels 1.4s ease-in-out infinite}
+g path:nth-child(1) {animation-duration:1550ms;animation-delay:-0ms}
+g path:nth-child(2) {animation-duration:1180ms;animation-delay:-213ms}
+g path:nth-child(3) {animation-duration:1470ms;animation-delay:-426ms}
+g path:nth-child(4) {animation-duration:1040ms;animation-delay:-639ms}
+g path:nth-child(5) {animation-duration:1650ms;animation-delay:-852ms}
+g path:nth-child(6) {animation-duration:1320ms;animation-delay:-1065ms}
+g path:nth-child(7) {animation-duration:1120ms;animation-delay:-1278ms}
+g path:nth-child(8) {animation-duration:1510ms;animation-delay:-1491ms}
+g path:nth-child(9) {animation-duration:1240ms;animation-delay:-1704ms}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="22" y="21" width="140" height="140" rx="16" fill="#ff509e" opacity=".09"/><g stroke="#ff509e" fill="none" stroke-width="5" stroke-linecap="round"><path d="M44 85v12"/><path d="M56 77v28"/><path d="M68 61v60"/><path d="M80 73v36"/><path d="M92 51v80"/><path d="M104 66v50"/><path d="M116 81v20"/><path d="M128 71v40"/><path d="M140 85v12"/></g><text x="198" y="45" font-size="17" fill="#ff509e" class="mono">02   /   VST3   /   WINDOWS   /   SWIFTUI</text><text x="196" y="101" font-size="47" fill="white" class="sans">LiveLink</text><text x="198" y="145" font-size="26" fill="#c7c4da" class="sans">Stream audio from your DAW to an iPhone.</text><path stroke="#ff509e" stroke-width="5" fill="none" d="M1095 113l44 -44m-39 0h39v39"/></svg>
