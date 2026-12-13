@@ -27,4 +27,8 @@ I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and 
 
 ---
 
-[All repositories](https://github.com/stth12?tab=repositories) &nbsp; · &nbsp; [Email me](mailto:popkaronaldo2003@mail.ru) &nbsp; · &nbsp; [Static view](./static.md)
+<p align="center">
+  <a href="https://github.com/stth12?tab=repositories"><img src="./assets/repositories-shine.webp" width="204" alt="All repositories"></a>
+  &nbsp;
+  <a href="mailto:popkaronaldo2003@mail.ru"><img src="./assets/mail-shine.webp" width="156" alt="Email me"></a>
+</p>
