@@ -1,6 +1,9 @@
 <img width="100%" src="./assets/cover-glass.png" alt="STTH12">
 
-I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/intro-small.png">
+  <img width="100%" src="./assets/intro.png" alt="I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.">
+</picture>
 
 <h2 align="center"><a name="selected-projects"></a><img width="280" src="./assets/selected-projects.png" alt="Selected projects"></h2>
 
