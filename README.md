@@ -1,30 +1,15 @@
-<div align="center">
-  <a href="https://github.com/stth12">
-    <img src="./assets/stth12-card.svg" alt="stth12 profile card" width="100%" />
-  </a>
-</div>
+<img src="./assets/cover.svg" width="100%" alt="STTH12 — Software developer building desktop tools, audio plugins and web apps. C#, .NET, TypeScript, Rust." />
+
+## Selected projects
+
+<a href="https://github.com/stth12/PhasmoEditor"><img src="./assets/PhasmoEditor.svg" width="100%" alt="PhasmoEditor — Phasmophobia save editor" /></a>
+
+<a href="https://github.com/stth12/LiveLink"><img src="./assets/LiveLink.svg" width="100%" alt="LiveLink — Stream DAW audio to an iPhone" /></a>
+
+<a href="https://github.com/stth12/Keyspace"><img src="./assets/Keyspace.svg" width="100%" alt="Keyspace — License management and offline verification" /></a>
 
 <p align="center">
-  <a href="https://github.com/stth12/PhasmoEditor"><img src="https://img.shields.io/badge/PhasmoEditor-171717?style=for-the-badge&logo=github&logoColor=white&labelColor=ff2bd6&color=171717" alt="PhasmoEditor" /></a>
-  <a href="https://stth12.github.io/designbureau/"><img src="https://img.shields.io/badge/designbureau-live-00f5ff?style=for-the-badge&labelColor=111111&color=00f5ff" alt="designbureau live" /></a>
-  <a href="mailto:popkaronaldo2003@mail.ru"><img src="https://img.shields.io/badge/mail-me-fff200?style=for-the-badge&labelColor=111111&color=fff200" alt="email" /></a>
+  <a href="https://github.com/stth12?tab=repositories"><b>All repositories</b></a>
+  &nbsp; ✦ &nbsp;
+  <a href="mailto:popkaronaldo2003@mail.ru"><b>Email me</b></a>
 </p>
-
-<details align="center">
-  <summary><b>press start</b></summary>
-  <br />
-  <p>
-    <code>C#</code>
-    <code>.NET</code>
-    <code>C</code>
-    <code>HTML</code>
-    <code>CSS</code>
-    <code>Git</code>
-    <code>Figma</code>
-  </p>
-  <p>Compact tools, sharp interfaces, zero sleepy screens.</p>
-</details>
-
-<div align="center">
-  <sub>clean code / loud pixels / no filler</sub>
-</div>
