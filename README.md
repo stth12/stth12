@@ -2,7 +2,7 @@
 
 I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.
 
-## Selected projects
+<h2 align="center"><a name="selected-projects"></a><img width="280" src="./assets/selected-projects-shine.webp" alt="Selected projects"></h2>
 
 <a href="https://github.com/stth12/PhasmoEditor">
   <picture>
