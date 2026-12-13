@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/cover-glass.webp" alt="STTH12">
+<img width="100%" src="./assets/cover-glass-shine.webp" alt="STTH12">
 
 I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.
 
