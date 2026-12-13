@@ -4,14 +4,26 @@ I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and 
 
 ## Selected projects
 
-<p><a href="https://github.com/stth12/PhasmoEditor"><img align="left" width="48" height="48" src="./assets/PhasmoEditor-glass.webp" alt=""><strong>PhasmoEditor</strong></a><br>
-Save editor for Phasmophobia.</p>
+<a href="https://github.com/stth12/PhasmoEditor">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/PhasmoEditor-small.webp">
+    <img width="100%" src="./assets/PhasmoEditor-card.webp" alt="PhasmoEditor — Phasmophobia save editor for Windows">
+  </picture>
+</a>
 
-<p><a href="https://github.com/stth12/LiveLink"><img align="left" width="48" height="48" src="./assets/LiveLink-glass.webp" alt=""><strong>LiveLink</strong></a><br>
-Stream DAW audio to your iPhone.</p>
+<a href="https://github.com/stth12/LiveLink">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/LiveLink-small.webp">
+    <img width="100%" src="./assets/LiveLink-card.webp" alt="LiveLink — Stream audio from your DAW to your iPhone">
+  </picture>
+</a>
 
-<p><a href="https://github.com/stth12/Keyspace"><img align="left" width="48" height="48" src="./assets/Keyspace-glass.webp" alt=""><strong>Keyspace</strong></a><br>
-License management and offline checks.</p>
+<a href="https://github.com/stth12/Keyspace">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/Keyspace-small.webp">
+    <img width="100%" src="./assets/Keyspace-card.webp" alt="Keyspace — Manage licenses and verify offline sessions">
+  </picture>
+</a>
 
 ---
 
