@@ -5,7 +5,9 @@
   <img width="100%" src="./assets/intro.png" alt="I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.">
 </picture>
 
-<h2 align="center"><a name="selected-projects"></a><img width="280" src="./assets/selected-projects.png" alt="Selected projects"></h2>
+<h3 align="center"><a name="selected-projects"></a><img width="280" src="./assets/selected-projects.png" alt="Selected projects"></h3>
+
+<img width="100%" src="./assets/divider-top.png" alt="">
 
 <a href="https://github.com/stth12/PhasmoEditor">
   <picture>
@@ -28,6 +30,6 @@
   </picture>
 </a>
 
----
+<img width="100%" src="./assets/divider-bottom.png" alt="">
 
 [All repositories](https://github.com/stth12?tab=repositories) &nbsp; · &nbsp; [Email me](mailto:popkaronaldo2003@mail.ru) &nbsp; · &nbsp; [Animated view](https://github.com/stth12)

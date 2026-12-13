@@ -5,7 +5,9 @@
   <img width="100%" src="./assets/intro-shine.webp" alt="I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.">
 </picture>
 
-<h2 align="center"><a name="selected-projects"></a><img width="280" src="./assets/selected-projects-shine.webp" alt="Selected projects"></h2>
+<h3 align="center"><a name="selected-projects"></a><img width="280" src="./assets/selected-projects-shine.webp" alt="Selected projects"></h3>
+
+<img width="100%" src="./assets/divider-top-shine.webp" alt="">
 
 <a href="https://github.com/stth12/PhasmoEditor">
   <picture>
@@ -28,7 +30,7 @@
   </picture>
 </a>
 
----
+<img width="100%" src="./assets/divider-bottom-shine.webp" alt="">
 
 <p align="center">
   <a href="https://github.com/stth12?tab=repositories"><img src="./assets/repositories-shine.webp" width="204" alt="All repositories"></a>
