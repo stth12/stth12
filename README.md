@@ -1,18 +1,18 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/cover-glass.png"><img width="100%" src="./assets/cover-glass.webp" alt="STTH12"></picture>
+<img width="100%" src="./assets/cover-glass.webp" alt="STTH12">
 
 I build desktop tools, audio plugins and web apps with C#, .NET, TypeScript and Rust.
 
 ## Selected projects
 
-<p><a href="https://github.com/stth12/PhasmoEditor"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/PhasmoEditor-glass.png"><img align="left" width="48" height="48" src="./assets/PhasmoEditor-glass.webp" alt=""></picture>&emsp;<strong>PhasmoEditor</strong></a><br>
-&emsp;Edit your Phasmophobia saves on Windows.</p>
+<p><a href="https://github.com/stth12/PhasmoEditor"><img align="left" width="48" height="48" src="./assets/PhasmoEditor-glass.webp" alt=""><strong>PhasmoEditor</strong></a><br>
+Save editor for Phasmophobia.</p>
 
-<p><a href="https://github.com/stth12/LiveLink"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/LiveLink-glass.png"><img align="left" width="48" height="48" src="./assets/LiveLink-glass.webp" alt=""></picture>&emsp;<strong>LiveLink</strong></a><br>
-&emsp;Stream audio from your DAW to your iPhone.</p>
+<p><a href="https://github.com/stth12/LiveLink"><img align="left" width="48" height="48" src="./assets/LiveLink-glass.webp" alt=""><strong>LiveLink</strong></a><br>
+Stream DAW audio to your iPhone.</p>
 
-<p><a href="https://github.com/stth12/Keyspace"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/Keyspace-glass.png"><img align="left" width="48" height="48" src="./assets/Keyspace-glass.webp" alt=""></picture>&emsp;<strong>Keyspace</strong></a><br>
-&emsp;Manage licenses and verify sessions offline.</p>
+<p><a href="https://github.com/stth12/Keyspace"><img align="left" width="48" height="48" src="./assets/Keyspace-glass.webp" alt=""><strong>Keyspace</strong></a><br>
+License management and offline checks.</p>
 
 ---
 
-[All repositories](https://github.com/stth12?tab=repositories) &nbsp; · &nbsp; [Email me](mailto:popkaronaldo2003@mail.ru)
+[All repositories](https://github.com/stth12?tab=repositories) &nbsp; · &nbsp; [Email me](mailto:popkaronaldo2003@mail.ru) &nbsp; · &nbsp; [Static view](./static.md)
